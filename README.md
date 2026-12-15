@@ -1,106 +1,119 @@
-📊 Análise de Dados com Python - Generation Brasil
+<div align="center">
+  <h1>📊 Análise de Dados com Python</h1>
+  <p><strong>Portfólio de Exercícios Práticos — Bootcamp Data Analytics | Generation Brasil</strong></p>
 
-Bem-vindo(a) ao meu repositório de estudos e projetos práticos! 🚀
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
+    <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" />
+    <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  </p>
+</div>
 
-Este espaço foi criado para documentar a minha jornada de aprendizado no bootcamp da Generation Brasil, reunindo os desafios, listas de exercícios e avaliações desenvolvidas com foco em Análise de Dados utilizando Python.
+---
 
-🎯 Objetivo do Repositório
+## 🎯 Sobre o Repositório
 
-Centralizar e versionar todo o código produzido durante as aulas e mentorias, demonstrando a evolução técnica na ingestão, limpeza, manipulação, análise exploratória (EDA) e visualização de dados aplicados a cenários reais de negócios.
+Este repositório reúne minha evolução prática na trilha de **Análise de Dados com Python**, desenvolvida durante o bootcamp de **Data Analytics da Generation Brasil**. 
 
-🛠️ Tecnologias e Ferramentas Utilizadas
+Os notebooks documentam o ciclo completo de trabalho de um Analista de Dados: desde a ingestão de dados brutos e saneamento de inconsistências reais até a manipulação estratégica, visualização orientada a insights e Análise Exploratória de Dados (EDA) aplicada a negócios.
 
-As principais ferramentas e bibliotecas aplicadas nos exercícios deste repositório incluem:
+---
 
-Linguagem: Python 3
+## 🗺️ Visão Geral dos Exercícios
 
-Manipulação e Análise de Dados: Pandas, NumPy
+| # | Módulo / Notebook | Domínio | Principais Habilidades |
+| :-: | :--- | :--- | :--- |
+| **01** | Carregamento de Dados | 🏥 Saúde | Ingestão multiformato (`CSV`, `Excel`, `JSON`), inspeção de DataFrames |
+| **02** | Limpeza de Dados | 🏥 Saúde | Tratamento de nulos, duplicatas, padronização de datas/textos e *outliers* |
+| **03** | Manipulação de Dados | 🏥 Saúde | Filtros, agregações (`groupby`), cruzamento de tabelas e métricas de negócio |
+| **04** | Visualização de Dados | 🏥 Saúde | Storytelling com dados (`Pergunta -> Dados -> Visualização -> Resultado -> Insight`) |
+| **05** | Análise Exploratória (EDA) | ⚽ Varejo Esportivo | Diagnóstico estatístico, distribuições e comportamento de vendas por jogos |
+| **06** | Avaliação de Fim de Unidade | 🛒 Varejo | Desafio prático de ponta a ponta: limpeza de anomalias, gráficos e conclusões |
 
-Visualização de Dados: Matplotlib, Seaborn
+---
 
-Ambiente de Desenvolvimento: Jupyter Notebook / Google Colab / VS Code
+## 📂 Detalhamento dos Projetos
 
-Versionamento: Git & GitHub
+### 🏥 Ciclo 1: Análise de Atendimentos Hospitalares (Exercícios 01 a 04)
 
-📚 Jornada de Exercícios e Projetos
+> Série progressiva construída sobre uma base de **100 atendimentos hospitalares**, evoluindo do dado bruto até a geração de recomendações gerenciais.
 
-Abaixo está o detalhamento de cada módulo e desafio concluído ao longo da formação:
+#### 🔹 01. Carregamento de Dados com Python e Pandas
+* **Desafio:** Receber os mesmos 100 atendimentos hospitalares em diferentes formatos de arquivo e consolidá-los em DataFrames.
+* **Práticas:** Leitura de arquivos (`read_csv`, `read_excel`, `read_json`), verificação de tipos de dados (`dtypes`), dimensões (`shape`) e visualização inicial (`head`, `info`).
 
-🏥 Ciclo 1: Dados Hospitalares (Do Carregamento à Visualização)
+#### 🔹 02. Limpeza de Dados com Python e Pandas
+* **Desafio:** Sanear uma base real repleta de problemas: registros duplicados, textos inconsistentes, datas em formatos misturados, valores impossíveis, dados ausentes e *outliers*.
+* **Entrega:** Criação das bases limpas e confiáveis `pac` (pacientes) e `atend` (atendimentos), prontas para análise.
 
-1. Carregamento de Dados com Python e Pandas
+#### 🔹 03. Manipulação de Dados
+* **Desafio:** Transformar dados limpos em respostas para perguntas operacionais e financeiras do hospital:
+  * *Quanto o hospital gasta por cidade?*
+  * *Qual tipo de atendimento é mais caro em cada departamento?*
+  * *Qual perfil de paciente enfrenta maior tempo de espera?*
+* **Práticas:** Agrupamentos, ordenações, cálculos estatísticos e criação de colunas derivadas.
 
-Contexto: Atuação como Analista de Dados recebendo uma base de 100 atendimentos hospitalares (dados fictícios) distribuídos em diferentes formatos de arquivo.
+#### 🔹 04. Visualização de Dados
+* **Desafio:** Traduzir resumos numéricos em comunicação visual clara utilizando **Pandas** (preparação) e **Matplotlib / Seaborn** (plotagem).
+* **Metodologia aplicada em cada gráfico:**
+  ```text
+  Pergunta -> Dados -> Visualização -> Resultado -> Insight
+  ```
+* **Foco:** Diferenciar a leitura descritiva do gráfico (*Resultado*) da interpretação estratégica responsável (*Insight*), sem extrapolar o que os dados comprovam.
 
-Objetivo: Realizar a leitura de cada formato de arquivo utilizando a biblioteca Pandas, estruturando-os em DataFrames distintos e inspecionando os dados carregados.
+---
 
-2. Limpeza de Dados com Python e Pandas
+### ⚽ Ciclo 2: Análise Exploratória de Dados — EDA (Exercícios 05 e 06)
 
-Contexto: Tratamento de uma base de atendimentos hospitalares contendo problemas típicos do mundo real: registros duplicados, inconsistências de texto, datas em formatos misturados, valores impossíveis, dados ausentes (missing values) e valores discrepantes (outliers).
+#### 🔹 05. Análise Exploratória de Dados — Loja Oficial do Aurora Futebol Clube
+* **Contexto:** Atuação como analista de dados da loja oficial de um clube mineiro centenário (fundado em 1925), avaliando vendas de camisas oficiais, ingressos e acessórios ao longo do campeonato.
+* **Objetivo:** Compreender a estrutura, confiabilidade e distribuição dos dados antes de tirar conclusões, investigando como o calendário de jogos impacta o desempenho comercial.
 
-Objetivo: Aplicar técnicas de Data Cleaning para transformar a base suja em duas tabelas limpas, padronizadas e confiáveis: pac (pacientes) e atend (atendimentos).
+#### 🔹 06. Avaliação de Fim de Unidade: Análise Exploratória de Dados (EDA)
+* **Contexto:** Desafio prático guiado para consolidar os conhecimentos da unidade em uma base de vendas.
+* **Entregas:** Identificação e limpeza de anomalias, construção de visualizações exploratórias e documentação analítica das descobertas.
 
-3. Manipulação de Dados
+---
 
-Contexto: Com a base devidamente higienizada na etapa anterior, o foco passa a ser a extração de respostas para perguntas de negócio do hospital.
+## 🛠️ Tecnologias e Ferramentas
 
-Objetivo: Utilizar filtros, agrupamentos (groupby) e agregações para responder a questões estratégicas, tais como:
+* **Linguagem:** Python 3
+* **Manipulação e Análise:** Pandas, NumPy
+* **Visualização de Dados:** Matplotlib, Seaborn
+* **Ambiente de Desenvolvimento:** Jupyter Notebook / Google Colab
 
-Quanto o hospital gasta por cidade?
+---
 
-Qual tipo de atendimento é mais caro em cada departamento?
+## 🚀 Como Executar os Projetos
 
-Qual é o perfil de pacientes que enfrenta maior tempo de espera?
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/teixeirackayky29/analise-de-dados-com-python.git](https://github.com/teixeirackayky29/analise-de-dados-com-python.git)
+   ```
 
-4. Visualização de Dados
+2. **Acesse a pasta do projeto:**
+   ```bash
+   cd analise-de-dados-com-python
+   ```
 
-Contexto: Transformar os dados resumidos em representações visuais que comuniquem informações claras para a tomada de decisão, seguindo o fluxo analítico:
-Pergunta -> Dados -> Visualização -> Resultado -> Insight
+3. **Instale as dependências necessárias:**
+   ```bash
+   pip install pandas numpy matplotlib seaborn jupyter
+   ```
 
-Objetivo: Combinar o poder do Pandas (organização e resumo) com Matplotlib e Seaborn (construção de gráficos) para descrever comportamentos nos dados e gerar insights acionáveis e fundamentados para a gestão hospitalar.
+4. **Inicie o Jupyter Notebook:**
+   ```bash
+   jupyter notebook
+   ```
 
-⚽ Ciclo 2: Varejo Esportivo e Análise Exploratória (EDA)
+---
 
-5. Análise Exploratória de Dados (EDA) - Aurora Futebol Clube
+## 👤 Autor
 
-Contexto: Atuação como Analista de Dados da Loja Oficial do Aurora Futebol Clube (clube mineiro centenário, fundado em 1925). A loja comercializa camisas oficiais, ingressos e acessórios, e a diretoria identificou variações nas vendas conforme o calendário de jogos.
+**Kayky Candido Teixeira**  
+*Analista de Dados em formação | Generation Brasil*
 
-Objetivo: Conduzir uma EDA completa antes de tirar conclusões precipitadas — investigando a confiabilidade dos dados, a distribuição dos valores e as diferenças entre grupos de produtos para apoiar decisões comerciais do clube.
-
-6. Avaliação de Fim de Unidade: Análise Exploratória de Dados (EDA)
-
-Contexto: Desafio prático de consolidação dos conhecimentos adquiridos na unidade, focado na análise de uma base de dados de vendas.
-
-Objetivo: Partindo de um código estruturado com tarefas guiadas (TODO), executar o ciclo completo de análise: identificar e corrigir anomalias nos registros, construir visualizações relevantes e documentar reflexões críticas sobre as descobertas obtidas.
-
-🚀 Como Executar os Projetos
-
-Se você quiser explorar ou executar os notebooks na sua própria máquina, siga os passos abaixo:
-
-Clone este repositório:
-
-git clone https://github.com/teixeirackayky29/analise-de-dados-com-python.git
-
-
-(Nota: Caso o nome da URL do repositório no GitHub contenha acentos ou espaços, utilize o link exato fornecido pelo botão "Code" no seu perfil).
-
-Acesse a pasta do projeto:
-
-cd analise-de-dados-com-python
-
-
-Instale as dependências necessárias:
-
-pip install pandas numpy matplotlib seaborn jupyter
-
-
-Execute os notebooks:
-Abra os arquivos .ipynb utilizando o Jupyter Notebook, VS Code ou faça o upload diretamente no Google Colab.
-
-🤝 Contribuições e Feedbacks
-
-Este é um repositório focado em aprendizado contínuo e evolução na área de dados. Sugestões de melhoria, dicas de boas práticas ou feedbacks sobre as análises são sempre muito bem-vindos!
-
-👨‍💻 Autor
-
-Desenvolvido por Kayky Teixeira (@teixeirackayky29) durante a formação na Generation Brasil.
+[![GitHub](https://img.shields.io/badge/GitHub-teixeirackayky29-181717?style=flat-square&logo=github)](https://github.com/teixeirackayky29)
